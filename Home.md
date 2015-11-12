@@ -4,11 +4,6 @@ Welcome to the cpp-primer-practise wiki!
 
 参考C++Primer中文版第五版
 
-#C++思维导图 
-
-标签（空格分隔）： C++
-
----
 
 #C++思维导图
 
