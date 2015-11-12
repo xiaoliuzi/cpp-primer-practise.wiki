@@ -103,7 +103,9 @@ Welcome to the cpp-primer-practise wiki!
 
 > * 定义模板
 > * 重载与模板
+
 ----
+
 ##4.高级主题
 
 ###1.标准库特殊用法
@@ -125,7 +127,9 @@ Welcome to the cpp-primer-practise wiki!
 > * 控制内存分配
 > * 类成员指针
 
+-----
 ##5.标准库
 
+----
 ##6.C++11新特性
 
