@@ -10,9 +10,9 @@ Welcome to the cpp-primer-practise wiki!
 ------
 ###1.变量和基本类型
 
-> * 引用、指针
-> * const
-> * **decltype**
+> * [X] 引用、指针
+> * [ ] const
+> * [ ] **decltype**
 
 ###2.string、vector迭代器和数组
 
